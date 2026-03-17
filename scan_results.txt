@@ -1,0 +1,9 @@
+Port Scan Results
+Target: google.com
+IP: 142.251.209.78
+Time: 2026-03-17 15:44:47.183813
+--------------------------------------------------
+Port 53 OPEN - Service: domain
+Port 80 OPEN - Service: http
+--------------------------------------------------
+Scanning Finished
